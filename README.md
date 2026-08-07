@@ -1,7 +1,37 @@
-Project Apps
+<div align="center">
 
-Project Apps is an Android customization project that brings different mobile experiences to your device through apps, interfaces, and personalization tools.
+# **🚀 Project Apps**
 
-The goal of Project Apps is to let users explore different phone styles and designs by providing customizable experiences inspired by various smartphones and operating systems. From Pixel-inspired interfaces to other Android designs, Project Apps combines creativity, UI experiments, and useful tools into one open-source project.
+**Transform your Android experience with apps, interfaces, and customization tools inspired by different smartphones and operating systems.**
 
-This project focuses on customization, user experience, and making Android more flexible without requiring users to replace their entire operating system.# Project-apps
+<img src="https://img.shields.io/badge/Status-Active-success" alt="Status">
+<img src="https://img.shields.io/badge/Platform-Android-green" alt="Platform">
+<img src="https://img.shields.io/badge/License-MIT-blue" alt="License">
+
+</div>
+
+---
+
+## 📱 About
+
+Project Apps is an open-source collection of Android customization apps designed to bring different phone experiences to your device.
+
+Whether you like Pixel, HyperOS, One UI, or other Android-inspired designs, Project Apps aims to make customization simple, modern, and fun.
+
+---
+
+## ✨ Features
+
+- 🎨 Beautiful Android-inspired interfaces
+- 📱 Multiple phone-style experiences
+- ⚡ Lightweight and fast
+- 🔓 Open source
+- 🚀 Regular updates
+
+---
+
+## 📦 Project Status
+
+This project is currently under active development.
+
+Stay tuned for new apps, features, and improvements.
